@@ -8,7 +8,6 @@
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.35+-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
-
 [Live Demo](https://taxibot-3bq2vahloszdn7mbrjkh8u.streamlit.app/) · [Report Bug](https://github.com/KrishnaSanjay21/taxibot/issues) · [LinkedIn](https://www.linkedin.com/in/krishna-sanjay-vaddi)
 
 </div>
@@ -27,11 +26,11 @@ TaxiBot is a production-ready AI-powered Business Intelligence copilot built on 
 
 | Feature | Description |
 |---|---|
-| 💬 **Natural Language → SQL** | Ask in plain English, Claude writes the SQLite query |
+| 💬 **Natural Language → SQL** | Ask in plain English, Groq (Llama 3) writes the SQLite query |
 | 📊 **Auto Chart Selection** | Automatically picks bar, line, pie, scatter, histogram, or heatmap |
 | 🔄 **Multi-turn Conversations** | Follow-up questions maintain full context |
 | ⚡ **Split-screen UI** | Chat panel on the left, live chart on the right |
-| 💡 **Key Insights** | Claude explains *what the data means*, not just what it shows |
+| 💡 **Key Insights** | Llama 3 explains *what the data means*, not just what it shows |
 | 🗃️ **Zero Setup Data** | 50K realistic trip records auto-generated on first run |
 | 📋 **Raw Query Viewer** | Inspect the generated SQL and raw result table |
 
@@ -43,7 +42,7 @@ TaxiBot is a production-ready AI-powered Business Intelligence copilot built on 
 User Question  (natural language)
       │
       ▼
- Claude Sonnet  (claude-sonnet-4-6)
+ Groq API  (Llama 3)
       ├── Understands intent
       ├── Generates valid SQLite SQL
       ├── Selects optimal chart type
@@ -91,7 +90,7 @@ The app auto-generates a realistic NYC taxi dataset on first launch — no downl
 
 ### Prerequisites
 - GitHub account
-- Anthropic API key → [console.anthropic.com](https://console.anthropic.com) *(free credits available)*
+- Groq API key → [console.groq.com](https://console.groq.com) *(free tier available)*
 
 ### Step 1 — Push to GitHub
 ```bash
@@ -110,7 +109,7 @@ git push -u origin main
 3. Set **Main file path** to `app.py`
 4. Click **"Advanced settings"** → **Secrets** and paste:
 ```toml
-ANTHROPIC_API_KEY = "sk-ant-xxxxxxxxxxxxxxxx"
+GROQ_API_KEY = "gsk_xxxxxxxxxxxxxxxx"
 ```
 5. Click **Deploy** ✅
 
@@ -129,7 +128,7 @@ cd taxibot
 pip install -r requirements.txt
 
 # 3. Add API key
-echo 'ANTHROPIC_API_KEY = "sk-ant-your-key-here"' > .streamlit/secrets.toml
+echo 'GROQ_API_KEY = "gsk_your-key-here"' > .streamlit/secrets.toml
 
 # 4. Run
 streamlit run app.py
@@ -157,7 +156,7 @@ streamlit run app.py
 | Layer | Technology |
 |---|---|
 | **UI** | Streamlit + Custom CSS |
-| **AI / LLM** | Anthropic Claude (`claude-sonnet-4-6`) |
+| **AI / LLM** | Groq API (Llama 3) |
 | **Database** | SQLite (embedded, zero-config) |
 | **Charts** | Plotly Express |
 | **Data Processing** | Pandas + NumPy |
@@ -191,5 +190,5 @@ MS Data Science & Analytics @ Florida Atlantic University
 ---
 
 <div align="center">
-  <sub>Built with 🚕 + Claude + Streamlit</sub>
+  <sub>Built with 🚕 + Groq + Streamlit</sub>
 </div>
