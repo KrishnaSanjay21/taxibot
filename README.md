@@ -7,8 +7,7 @@
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://your-app.streamlit.app)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.35+-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Claude](https://img.shields.io/badge/Powered%20by-Claude%20Sonnet-7C6AF7?style=flat)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat)
+
 
 [Live Demo](https://taxibot-3bq2vahloszdn7mbrjkh8u.streamlit.app/) · [Report Bug](https://github.com/KrishnaSanjay21/taxibot/issues) · [LinkedIn](https://www.linkedin.com/in/krishna-sanjay-vaddi)
 
